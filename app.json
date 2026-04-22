@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "chijik-nyang",
+    "name": "치직냥",
     "slug": "chijik-nyang",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "landscape",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
@@ -21,10 +21,20 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.nayejin.chijiknyang"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "16043b27-97b6-477c-bf5f-aff8a4d28838"
+      }
+    },
+    "owner": "nayejin"
   }
 }
